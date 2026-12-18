@@ -42,7 +42,7 @@
     <section class="hero">
         <h1>Играй в Minecraft с <span>CraftClient</span></h1>
         <p>Лёгкий и быстрый лаунчер с поддержкой модов Fabric, NeoForge и Forge, встроенным каталогом Modrinth и запуском на весь экран в один клик.</p>
-        <a href="https://github.com" class="btn-download">СКАЧАТЬ ДЛЯ WINDOWS</a>
+        <a id="dl-btn" href="#" class="btn-download">СКАЧАТЬ ДЛЯ WINDOWS</a>
         <div class="sub-info">Windows 10 / 11 (64-bit) • Бесплатно • Не требует установки Java</div>
     </section>
 
@@ -74,5 +74,14 @@
         CraftClient Project • Создано для игроков и подписчиков
     </footer>
 
+    <script>
+        const user = "gkrivandos";
+        const repo = "craftclient";
+        const tag = "v0.1.0";
+        const file = "CraftClient.zip";
+        document.getElementById("dl-btn").href = "https://github.com" + user + "/" + repo + "/releases/download/" + tag + "/" + file;
+    </script>
+
 </body>
 </html>
+
