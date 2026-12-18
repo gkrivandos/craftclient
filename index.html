@@ -1,1 +1,78 @@
-<!doctype html><html><head><meta http-equiv="Content-type" content="text/html; charset=utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no,viewport-fit=cover"/><meta name="apple-mobile-web-app-capable" content="yes"/><script defer="defer" src="/hbui/index-a4f182116a64afbf2657.js"></script><link href="/hbui/index-9694a7298a901e20d2f8.css" rel="stylesheet"><link href="/hbui/menus-theme-1cbf519b33a90decf96e.css" rel="stylesheet"><link href="/hbui/gameplay-theme-73c7801c2b4664cb356a.css" rel="stylesheet"></head><body><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraftClient — Твой Minecraft Лаунчер</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0f1115; color: #ffffff; line-height: 1.6; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; background: #161920; border-bottom: 1px solid #222630; }
+        .logo { font-size: 24px; font-weight: 800; color: #2ecc71; letter-spacing: 1px; }
+        
+        .hero { text-align: center; padding: 100px 10% 80px; background: radial-gradient(circle at top, #1a2e22 0%, #0f1115 65%); }
+        .hero h1 { font-size: 52px; font-weight: 900; margin-bottom: 15px; }
+        .hero h1 span { color: #2ecc71; }
+        .hero p { font-size: 18px; color: #95a5a6; max-width: 600px; margin: 0 auto 35px; }
+        
+        .btn-download { display: inline-block; background: #2ecc71; color: #0f1115; font-size: 18px; font-weight: 800; padding: 18px 42px; border-radius: 12px; text-decoration: none; transition: 0.2s; box-shadow: 0 10px 25px rgba(46, 204, 113, 0.3); }
+        .btn-download:hover { background: #27ae60; transform: translateY(-2px); }
+        .sub-info { margin-top: 15px; font-size: 13px; color: #7f8c8d; }
+
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; padding: 60px 10%; }
+        .card { background: #161920; padding: 30px; border-radius: 16px; border: 1px solid #222630; }
+        .card h3 { color: #2ecc71; font-size: 20px; margin-bottom: 10px; }
+        .card p { color: #95a5a6; font-size: 15px; }
+
+        .steps { padding: 40px 10% 80px; text-align: center; }
+        .steps h2 { font-size: 32px; margin-bottom: 30px; }
+        .step-box { background: #161920; max-width: 700px; margin: 0 auto; padding: 30px; border-radius: 16px; text-align: left; border: 1px solid #222630; }
+        .step-box p { margin-bottom: 12px; font-size: 16px; color: #ecf0f1; }
+        .step-box span { color: #2ecc71; font-weight: bold; margin-right: 8px; }
+
+        footer { text-align: center; padding: 25px; background: #161920; color: #7f8c8d; font-size: 14px; border-top: 1px solid #222630; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">CRAFTCLIENT</div>
+    </header>
+
+    <section class="hero">
+        <h1>Играй в Minecraft с <span>CraftClient</span></h1>
+        <p>Лёгкий и быстрый лаунчер с поддержкой модов Fabric, NeoForge и Forge, встроенным каталогом Modrinth и запуском на весь экран в один клик.</p>
+        <a href="https://github.com" class="btn-download">СКАЧАТЬ ДЛЯ WINDOWS</a>
+        <div class="sub-info">Windows 10 / 11 (64-bit) • Бесплатно • Не требует установки Java</div>
+    </section>
+
+    <section class="features">
+        <div class="card">
+            <h3>Все ядра модов</h3>
+            <p>Поддержка Vanilla, Fabric, NeoForge и Forge. Лаунчер сам скачает нужную версию и встроенную Java.</p>
+        </div>
+        <div class="card">
+            <h3>Каталог Modrinth</h3>
+            <p>Ищи и устанавливай любимые моды прямо внутри окна лаунчера без поиска файлов по сторонним сайтам.</p>
+        </div>
+        <div class="card">
+            <h3>Быстрый старт</h3>
+            <p>Запоминает твой никнейм, версию и выбранное ядро. Автоматически разворачивает игру на весь экран.</p>
+        </div>
+    </section>
+
+    <section class="steps">
+        <h2>Как запустить за 3 шага</h2>
+        <div class="step-box">
+            <p><span>1.</span> Скачай архив <b>CraftClient.zip</b> по кнопке выше и распакуй его в любую папку.</p>
+            <p><span>2.</span> Запусти файл <b>CraftClient.exe</b> (если Windows спросит подтверждение — нажми «Подробнее» → «Выполнить в любом случае»).</p>
+            <p><span>3.</span> Впиши свой ник, выбери версию и нажми <b>ИГРАТЬ</b>!</p>
+        </div>
+    </section>
+
+    <footer>
+        CraftClient Project • Создано для игроков и подписчиков
+    </footer>
+
+</body>
+</html>
